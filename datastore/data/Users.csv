@@ -1,0 +1,9 @@
+id,name,email,role,phone,bloodGroup
+usr-p01,Eleanor Vance,eleanor@example.com,patient,+1 555-0192,O+
+usr-d01,Dr. Aris Thorne,dr.thorne@novacare.com,doctor,+1 555-0283,A+
+usr-h01,St. Jude Memorial Hospital,admin@stjude.org,hospital,+1 555-0391,O+
+usr-ph01,MediQuick Pharmacy Hub,orders@mediquick.com,pharmacy,+1 555-0482,B+
+usr-lab01,BioTech Diagnostics Lab,reports@biotechlabs.com,laboratory,+1 555-0573,AB+
+usr-amb01,Driver Marcus Vance,marcus.amb@novacare.com,ambulance,+1 555-0664,O-
+usr-del01,Rider David Chen,david.delivery@novacare.com,delivery,+1 555-0755,A+
+usr-adm01,Catalyst Admin Portal,admin@novacare.ai,admin,+1 555-0846,O+

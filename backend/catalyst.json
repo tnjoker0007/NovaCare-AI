@@ -1,0 +1,17 @@
+{
+  "project_name": "novaai",
+  "project_id": "57871000000013025",
+  "functions": {
+    "target": "catalyst-functions",
+    "ignore": [
+      ".git",
+      "node_modules"
+    ]
+  },
+  "client": {
+    "source": "../frontend/dist"
+  },
+  "datastore": {
+    "tables_schema": "datastore/schemas.json"
+  }
+}

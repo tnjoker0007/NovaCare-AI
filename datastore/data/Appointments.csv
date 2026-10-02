@@ -1,0 +1,3 @@
+id,patientId,patientName,doctorId,doctorName,specialty,date,time,status,type,notes
+apt-101,usr-p01,Eleanor Vance,usr-d01,Dr. Aris Thorne,Cardiology,2026-07-31,10:30 AM,Confirmed,In-Person,Routine ECG checkup and blood pressure evaluation
+apt-102,usr-p01,Eleanor Vance,usr-d02,Dr. Elena Rostova,Neurology,2026-08-04,02:00 PM,Scheduled,Video Consultation,Migraine follow-up

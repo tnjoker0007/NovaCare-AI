@@ -1,0 +1,16 @@
+{
+  "project_name": "novaai",
+  "project_id": "57871000000013025",
+  "client": {
+    "source": "client"
+  },
+  "datastore": {
+    "tables_schema": "datastore/schemas.json"
+  },
+  "slate": [
+    {
+      "name": "novaai",
+      "source": "client"
+    }
+  ]
+}

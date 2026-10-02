@@ -1,0 +1,122 @@
+{
+  "tables": [
+    {
+      "name": "Users",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "name", "type": "VarChar", "max_length": 100 },
+        { "name": "email", "type": "VarChar", "max_length": 100 },
+        { "name": "role", "type": "VarChar", "max_length": 30 },
+        { "name": "phone", "type": "VarChar", "max_length": 20 },
+        { "name": "bloodGroup", "type": "VarChar", "max_length": 5 }
+      ]
+    },
+    {
+      "name": "Appointments",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "patientId", "type": "VarChar", "max_length": 50 },
+        { "name": "doctorName", "type": "VarChar", "max_length": 100 },
+        { "name": "specialty", "type": "VarChar", "max_length": 100 },
+        { "name": "date", "type": "Date" },
+        { "name": "time", "type": "VarChar", "max_length": 20 },
+        { "name": "status", "type": "VarChar", "max_length": 30 },
+        { "name": "type", "type": "VarChar", "max_length": 30 }
+      ]
+    },
+    {
+      "name": "MedicalRecords",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "patientId", "type": "VarChar", "max_length": 50 },
+        { "name": "title", "type": "VarChar", "max_length": 200 },
+        { "name": "date", "type": "Date" },
+        { "name": "provider", "type": "VarChar", "max_length": 100 },
+        { "name": "summary", "type": "Text" },
+        { "name": "verified", "type": "Boolean" }
+      ]
+    },
+    {
+      "name": "Prescriptions",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "patientId", "type": "VarChar", "max_length": 50 },
+        { "name": "doctorName", "type": "VarChar", "max_length": 100 },
+        { "name": "date", "type": "Date" },
+        { "name": "medicines", "type": "Text" },
+        { "name": "status", "type": "VarChar", "max_length": 30 },
+        { "name": "pharmacyAssigned", "type": "VarChar", "max_length": 100 }
+      ]
+    },
+    {
+      "name": "PharmacyInventory",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "name", "type": "VarChar", "max_length": 100 },
+        { "name": "category", "type": "VarChar", "max_length": 50 },
+        { "name": "stock", "type": "BigInt" },
+        { "name": "unitPrice", "type": "Double" },
+        { "name": "rxRequired", "type": "Boolean" }
+      ]
+    },
+    {
+      "name": "MedicineOrders",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "patientId", "type": "VarChar", "max_length": 50 },
+        { "name": "patientName", "type": "VarChar", "max_length": 100 },
+        { "name": "items", "type": "Text" },
+        { "name": "total", "type": "Double" },
+        { "name": "status", "type": "VarChar", "max_length": 50 },
+        { "name": "deliveryDriver", "type": "VarChar", "max_length": 100 }
+      ]
+    },
+    {
+      "name": "LabTests",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "testName", "type": "VarChar", "max_length": 100 },
+        { "name": "category", "type": "VarChar", "max_length": 50 },
+        { "name": "price", "type": "Double" },
+        { "name": "fastingRequired", "type": "Boolean" },
+        { "name": "TurnaroundTime", "type": "VarChar", "max_length": 30 }
+      ]
+    },
+    {
+      "name": "SOS_Alerts",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "patientId", "type": "VarChar", "max_length": 50 },
+        { "name": "patientName", "type": "VarChar", "max_length": 100 },
+        { "name": "condition", "type": "VarChar", "max_length": 200 },
+        { "name": "location", "type": "VarChar", "max_length": 200 },
+        { "name": "etaMinutes", "type": "BigInt" },
+        { "name": "ambulanceAssigned", "type": "VarChar", "max_length": 100 }
+      ]
+    },
+    {
+      "name": "InsuranceClaims",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "policyNo", "type": "VarChar", "max_length": 50 },
+        { "name": "patientName", "type": "VarChar", "max_length": 100 },
+        { "name": "provider", "type": "VarChar", "max_length": 100 },
+        { "name": "claimAmount", "type": "Double" },
+        { "name": "coverageType", "type": "VarChar", "max_length": 100 },
+        { "name": "status", "type": "VarChar", "max_length": 50 },
+        { "name": "approvedAmount", "type": "Double" }
+      ]
+    },
+    {
+      "name": "WalletTransactions",
+      "columns": [
+        { "name": "id", "type": "VarChar", "max_length": 50, "is_primary_key": true },
+        { "name": "type", "type": "VarChar", "max_length": 20 },
+        { "name": "amount", "type": "Double" },
+        { "name": "description", "type": "VarChar", "max_length": 200 },
+        { "name": "date", "type": "Date" },
+        { "name": "balance", "type": "Double" }
+      ]
+    }
+  ]
+}
